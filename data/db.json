@@ -1,0 +1,54 @@
+{
+  "profile": {
+    "id": 1,
+    "studentId": "6730200600",
+    "firstName": "ปิยังกูร5555",
+    "lastName": "ทองรุจิโรจน์",
+    "major": "วิทยาการคอมพิวเตอร์",
+    "faculty": "คณะวิทยาศาสตร์และเทคโนโลยี",
+    "previousSchool": "สวนกุหลาบวิทยาลัยปทุมธานี",
+    "photo": "fame.JPG"
+  },
+  "userImage": {
+    "id": 1,
+    "url": ""
+  },
+  "courses": [
+    {
+      "id": "1",
+      "courseCode": "CS101",
+      "courseName": "Introduction to Programming",
+      "credits": 3,
+      "grade": "B+"
+    },
+    {
+      "id": "2",
+      "courseCode": "CS201",
+      "courseName": "Data Structures",
+      "credits": 3,
+      "grade": "B+"
+    },
+    {
+      "id": "3",
+      "courseCode": "CS301",
+      "courseName": "Database Systems",
+      "credits": 3,
+      "grade": "C"
+    },
+    {
+      "id": "4",
+      "courseCode": "CS401",
+      "courseName": "Web Application Development",
+      "credits": 3,
+      "grade": "B"
+    },
+    {
+      "id": "f955",
+      "courseCode": "CS401",
+      "courseName": "ประวัติศาสคร์",
+      "credits": 3,
+      "grade": "F"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}
